@@ -1,2 +1,2 @@
-Welcome to the MSIXDevGuide wiki!
+Welcome to the MSIX Developers Guide wiki!
 
